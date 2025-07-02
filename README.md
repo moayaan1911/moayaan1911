@@ -65,14 +65,6 @@
 
 <br>
 
-## Github Stats
-
-<p align="center">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=moayaan1911&theme=dark&hide_border=false"/>
-</p>
-
-<br>
-
 ## THANK YOU
 
 <p align="center">
