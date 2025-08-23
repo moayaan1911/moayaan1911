@@ -11,7 +11,7 @@
 </div>
 
 <p align="center">
-  Hello there! I'm Mohammad Ayaan Siddiqui, a developer and strategist bridging the gap between deep technology and strategic business application in the decentralized world. With a foundation in full-stack blockchain development and a current pursuit of an MBA in Blockchain Management, I bring a unique perspective that combines technical execution with forward-thinking leadership. My goal is to build, invest in, and consult on innovative Web3 projects that are poised to make a real-world impact.
+  Hello there! I'm Mohammad Ayaan Siddiqui, a developer and strategist bridging the gap between deep technology and strategic business application in the decentralized world. With a foundation in Full-Stack Blockchain Development,MBA in Blockchain Management and Crypto Research&Investment, I bring a unique perspective that combines technical execution with forward-thinking leadership. My goal is to build, invest in, and consult on innovative Web3 projects that are poised to make a real-world impact.
 </p>
 
 <p align="center">
