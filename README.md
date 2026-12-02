@@ -7,7 +7,7 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=sans-serif&size=22&color=10b981&center=true&vCenter=true&width=560&lines=Smart+Contract+Developer;Smart+Contract+Auditor;AI+Engineer;Independent+Researcher" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=sans-serif&size=22&color=10b981&center=true&vCenter=true&width=560&lines=Blockchain+Developer;Smart+Contract+Auditor;Full+Stack+Developer;Independent+Researcher" />
 </div>
 
 <p align="center">
