@@ -11,7 +11,7 @@
 </div>
 
 <p align="center">
-  I'm MD Ayaan Siddiqui, a blockchain developer with an Online MBA in Blockchain Management from Università degli Studi Guglielmo Marconi, Italy. I write Solidity for DeFi systems, ship scalable full stack applications, audit contracts end to end, and build AI agents and MCP tooling on top of LLMs. Pursuing further Academic Research across Blockchain, Agentic & Islamic tracks.
+  I'm MD Ayaan Siddiqui, a blockchain developer with an Online MBA in Blockchain Management from Università degli Studi Guglielmo Marconi, Italy. I write Solidity for DeFi systems, ship scalable full stack applications, audit contracts end to end, and build AI agents and MCP tools. Pursuing further Academic Research across Blockchain, Agentic & Islamic tracks.
 </p>
 
 <p align="center">
