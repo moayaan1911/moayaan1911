@@ -23,7 +23,8 @@
   <a href="https://blog.moayaan.com" target="_blank">Blog</a> •
   <a href="https://medium.com/@moayaan.eth" target="_blank">Medium</a> •
   <a href="https://x.com/moayaan1911" target="_blank">Twitter/X</a> •
-  <a href="mailto:moayaan.eth@gmail.com" target="_blank">Email</a>
+  <a href="mailto:moayaan.eth@gmail.com" target="_blank">Email</a> •
+  <a href="https://t.me/moayaan1911" target="_blank">Telegram</a>
 </div>
 
 ---
